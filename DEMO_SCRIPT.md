@@ -3,8 +3,8 @@
 **Audience:** enterprise CTO / IT leadership running a hybrid stack (SAP + Microsoft +
 Salesforce + ServiceNow).
 **Runtime:** ~8 minutes (5 min build, 3 min framing + Q&A).
-**Setup:** VS Code with the Claude Code panel; a Simple Browser tab; `eh12023` is public
-HTTPS (no VPN). Use **suffix `8`** on stage (`7` and `3` are already live as fallbacks).
+**Setup:** VS Code with the Claude Code panel; a Simple Browser tab; the target system is
+public HTTPS (no VPN). Use **suffix `8`** on stage (`7` and `3` are already live as fallbacks).
 
 `[SAY]` = what you say · `[DO]` = what you do on screen.
 

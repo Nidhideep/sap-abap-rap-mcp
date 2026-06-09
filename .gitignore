@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+.env.local
+*.pem
+*.key
+
+# Build output
+dist/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
